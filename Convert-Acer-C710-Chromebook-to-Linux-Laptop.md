@@ -125,3 +125,32 @@ __Note:__  a password is not needed.
 
 * run ‘ubuntu’.
 * the Chromebook should reboot into ChrUbuntu.
+
+# Complete Conversion
+## Removing ChromeOS completely and converting to a full Linux laptop
+
+In order to completely convert my Acer C710 into a fully functional Linux laptop, I had to short circuit/bridge the write jump protector.  I followed the guide from https://en.wikibooks.org/wiki/De-chroming_chromebooks/Flashing_Tutorials/Acer_C710. I have placed the steps below as well.
+* Remove the back of the laptop, by removing the screw under warranty sticker
+* Slide battery removal latch and hold, removing the battery, then pull the back cover away from the laptop
+* Next, you will need to bridge, or short-circuit, the hardware write-protect jumper
+* Fold a piece of foil into a wedge and place between the 2 pins of the write-protect jumper, http://imgur.com/dAthELJ
+* Make sure the foil is secure and the circuit is closed
+* Replace the cover, battery, and connect the power.
+* Boot into ChromeOS
+* You will need to ensure that you are in developer mode
+* If you are, proceed with the next step (If you are not, hold Escape+Refresh(F3) and press the power button, then hit Ctrl+D at the Recovery screen and confirm)
+* You will need to flash a new BIOS by selecting the BIOS appropriate to your laptop
+SeaBIOS for Intel Celeron 1007U (NU.SH7AA.02x)
+md5sum: 1a4cbde266bdf5572c019274abc64a52
+SeaBIOS for Intel Celeron 847
+md5sum: 9c312fbb7164acb31fb6e130b991ebc9
+Grub2 for Intel Celeron 847
+md5sum: 9c5993518ddf97ab4c4cf7e0a2f84570
+Windows for Intel Celeron 847
+md5sum: 4bfb10dbd10380d78bc6b4c501adcd10
+* After you have flashed a new BIOS, power off the laptop 
+* Remove the back cover and battery and remove the foil
+* Replace the back cover and battery, insert a bootable USB stick of your operating system of choice and install
+
+My operating system of choice is Netrunner OS, http://www.netrunner.com/.  It is a complete GNU/Linux based OS, http://www.netrunner.com/netrunner-overview/.
+ 
