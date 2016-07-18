@@ -25,16 +25,16 @@ I created a pair of sound responsive GEMMA earrings using two tutorials, https:/
 * Cut and strip wires in order to connect the GEMME to the NeoPixel Ring.
 * Solder stranded wires in three spots on the NeoPixel Ring, following Circuit Diagram 1
   * D1 to Data Input
-GND to GND 
-Vout to Power
+  * GND to GND 
+  * Vout to Power
 * Arrange Gemma in center of the ring
 * Connect the mic on the front side, following Circuit Diagram 2
-A1 to AUD
-Gnd to GND
-3Vo to VCC
+  * A1 to AUD
+  * Gnd to GND
+  * 3Vo to VCC
 * Make sure that you use the 3.3v out and not VOut
 * Follow the directions here, https://learn.adafruit.com/gemma-hoop-earrings/program-over-usb, to set up the program.  
 * Program over usb using code listed above
 * Attach jewelry findings
-* Use double-sided tape and attach battery
+* Use double-sided tape and attach battery to the back of the earrings
 * Wear earrings and enjoy
