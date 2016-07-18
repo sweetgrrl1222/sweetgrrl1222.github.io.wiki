@@ -24,9 +24,9 @@ I created a pair of sound responsive GEMMA earrings using two tutorials, https:/
 # Steps
 * Cut and strip wires in order to connect the GEMME to the NeoPixel Ring.
 * Solder stranded wires in three spots on the NeoPixel Ring, following Circuit Diagram 1
-_* D1 to Data Input_
-_* GND to GND _
-_* Vout to Power_
+* _ D1 to Data Input_
+* _ GND to GND _
+* _ Vout to Power_
 * Arrange Gemma in center of the ring
 * Connect the mic on the front side, following Circuit Diagram 2
 _* A1 to AUD_
