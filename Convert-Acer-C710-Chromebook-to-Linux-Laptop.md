@@ -141,17 +141,13 @@ In order to completely convert my Acer C710 into a fully functional Linux laptop
 * If you are, proceed with the next step (If you are not, hold Escape+Refresh(F3) and press the power button, then hit Ctrl+D at the Recovery screen and confirm)
 * You will need to flash a new BIOS by selecting the BIOS appropriate to your laptop
 
-[SeaBIOS for Intel Celeron 1007U (NU.SH7AA.02x)](http://johnlewis.ie/coreboot-c710-1007u-test.rom)
-md5sum: 1a4cbde266bdf5572c019274abc64a52
+  * [SeaBIOS for Intel Celeron 1007U (NU.SH7AA.02x)](http://johnlewis.ie/coreboot-c710-1007u-test.rom) md5sum: a4cbde266bdf5572c019274abc64a52
 
-[SeaBIOS for Intel Celeron 847](http://johnlewis.ie/coreboot-parrot-seabios-suspend-27102013.rom)
-md5sum: 9c312fbb7164acb31fb6e130b991ebc9
+  * [SeaBIOS for Intel Celeron 847](http://johnlewis.ie/coreboot-parrot-seabios-suspend-27102013.rom) md5sum: 9c312fbb7164acb31fb6e130b991ebc9
 
-[Grub2 for Intel Celeron 847](http://johnlewis.ie/coreboot-parrot-grub2-suspend-27102013.rom)
-md5sum: 9c5993518ddf97ab4c4cf7e0a2f84570
+  * [Grub2 for Intel Celeron 847](http://johnlewis.ie/coreboot-parrot-grub2-suspend-27102013.rom) md5sum: 9c5993518ddf97ab4c4cf7e0a2f84570
 
-[Windows for Intel Celeron 847](http://johnlewis.ie/coreboot-parrot-seabios-windows-27102013.rom)
-md5sum: 4bfb10dbd10380d78bc6b4c501adcd10
+  * [Windows for Intel Celeron 847](http://johnlewis.ie/coreboot-parrot-seabios-windows-27102013.rom) md5sum: 4bfb10dbd10380d78bc6b4c501adcd10
 
 * After you have flashed a new BIOS, power off the laptop 
 * Remove the back cover and battery and remove the foil
